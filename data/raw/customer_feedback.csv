@@ -1,0 +1,17 @@
+customer_id,feedback_text,date,region,category
+101,"App crashes every time I login",2026-05-01,India,Technical Issue
+102,"Excellent customer support",2026-05-01,USA,Praise
+103,"Refund is still pending",2026-05-02,UK,Refund
+104,"Late delivery again",2026-05-03,India,Complaint
+105,"Website payment failed",2026-05-04,USA,Technical Issue
+106,"Amazing service quality",2026-05-04,India,Praise
+107,"Need refund immediately",2026-05-05,UK,Refund
+108,"Order arrived damaged",2026-05-05,India,Complaint
+109,"App freezes during checkout",2026-05-06,USA,Technical Issue
+110,"Very happy with support team",2026-05-06,UK,Praise
+111,"Refund not received yet",2026-05-07,India,Refund
+112,"Delivery was too slow",2026-05-07,USA,Complaint
+113,"Login issue after update",2026-05-08,India,Technical Issue
+114,"Super quick response from team",2026-05-08,USA,Praise
+115,"Money not refunded",2026-05-09,UK,Refund
+116,"Package came late again",2026-05-09,India,Complaint
